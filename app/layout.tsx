@@ -27,6 +27,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+<script 
+  src="https://server.glowhub.space/widget/tracker.js"
+  data-website-id="3e688886-267f-4cba-96b2-4e39eec7f443"
+  defer>
+</script>
         {children}
       </body>
     </html>
